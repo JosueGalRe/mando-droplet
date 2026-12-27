@@ -14,8 +14,10 @@ Regenerate the sample screenshots and the Dynamic Island crops for the README:
 
 ```bash
 MANDO_SAMPLE_HUD_OPEN=1 droppykit run -- --shots ./shots --report ./shots/report.json --shot-height 1350 -useFlatButtons YES
-sips -c 418 984 --cropOffset 1196 832 shots/shelf-widget.png --out shots/island-home.png
-sips -c 254 684 --cropOffset 1819 983 shots/hud.png --out shots/island-hud.png
+sips -c 418 984 --cropOffset 922 912 shots/shelf-widget.png --out shots/island-home.png
+sips -c 254 684 --cropOffset 1585 1062 shots/hud.png --out shots/island-hud.png
+MANDO_SAMPLE_CHAT=1 droppykit run -- --page shelf-widget --shots /tmp/mando-chat --shot-height 1350 -useFlatButtons YES
+sips -c 626 984 --cropOffset 1130 912 /tmp/mando-chat/shelf-widget.png --out shots/island-chat.png
 ```
 
 `AGENTS.md` is the brief for coding agents, and `.mcp.json` /
