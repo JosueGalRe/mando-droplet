@@ -56,7 +56,7 @@ you're doing.
 
 ## Requirements
 
-- [Droppy](https://getdroppy.app) 17.0 with DroppyKit 1.35 or later.
+- [Droppy](https://getdroppy.app) 17.0 with DroppyKit 1.36 or later.
 - [Mando](https://github.com/JosueGalRe/mando#getting-the-fork) running on the same Mac and paired with your Android phone.
   The widget opens Mando first and falls back to the previous Gossip fork. Droppy's player recognizes both.
   Upstream Gossip doesn't have the bridge this droplet talks to.

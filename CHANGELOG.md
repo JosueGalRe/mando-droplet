@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.0] - 2026-12-27
+
+- Updated to DroppyKit 1.36.0 and drew Home and live notification tiles on Droppy's recessed cards.
+- Used the Mando Mac icon for local builds and GitHub releases.
+- Returned the shared Phone music row to notifications when Droppy takes playback, restoring controls when Droppy switches players.
+- Kept the conversation recipient when a chat update contains only your own reply.
+
 ## [2.0.0] - 2026-12-12
 
 - Renamed the droplet to Mando. Install `Mando.droplet` as a new local droplet and remove the old Gossip droplet.
